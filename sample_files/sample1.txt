@@ -1,0 +1,3 @@
+This is a sample text file for testing the file vault API.
+It contains some basic text content that we can use to test file uploads.
+This file will be used to demonstrate the deduplication feature.
